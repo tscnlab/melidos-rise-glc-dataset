@@ -1,6 +1,6 @@
 [
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S001",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -5443,7 +5443,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S002",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -10887,7 +10887,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S003",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -16330,7 +16330,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S004",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -22082,7 +22082,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S005",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -27526,7 +27526,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S006",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -32969,7 +32969,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S007",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -38721,7 +38721,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S008",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -44164,7 +44164,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S009",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -49607,7 +49607,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S010",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -55359,7 +55359,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S011",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -60538,7 +60538,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S012",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -65739,7 +65739,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S013",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -71492,7 +71492,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S014",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -76593,7 +76593,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S015",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -82003,7 +82003,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S016",
     "dataset_participant_associated": true,
     "dataset_crossref": {
@@ -87755,7 +87755,7 @@
     ]
   },
   {
-    "schema_version": "3.0.2",
+    "schema_version": "3.2.0",
     "dataset_internal_id": "MELIDOS_RISE_S017",
     "dataset_participant_associated": true,
     "dataset_crossref": {
